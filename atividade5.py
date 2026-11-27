@@ -12,5 +12,5 @@ df['Date_reported']=pd.to_datetime(df['Date_reported'])
 
 fig1=px.line(df,x='Date_reported',y='Cumulative_cases', color='Country')
 
-
+fig1.update_layout(xaxistitle='Data',yaxis_title='Número de casos')
 st.plotly_chart(fig1, use_container_width=True)
